@@ -1,0 +1,385 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>ExaArch — كل امتحاناتك السابقة في مكان واحد</title>
+    <meta
+      name="description"
+      content="ExaArch: تطبيق امتحانات سابقة لطلاب كلية الشريعة والقانون بجامعة القضارف. تصفح، ابحث، واعمل بدون إنترنت."
+    />
+    <meta name="theme-color" content="#603A9B" />
+    <link rel="icon" type="image/png" href="assets/icons/favicon.png" />
+    <link rel="apple-touch-icon" href="assets/images/logo.png" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;900&display=swap"
+      rel="stylesheet"
+    />
+    <script>
+      /* Apply saved theme before paint to avoid a flash */
+      (function () {
+        try {
+          var t = localStorage.getItem("exaarch-theme");
+          if (t) document.documentElement.setAttribute("data-theme", t);
+        } catch (e) {}
+      })();
+    </script>
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/responsive.css" />
+  </head>
+  <body>
+    <header>
+      <div class="wrap nav">
+        <a href="#home" class="brand" aria-label="ExaArch">
+          <i
+            class="fa-solid fa-graduation-cap ico"
+            style="font-size: 1.7rem"
+            aria-hidden="true"
+          ></i
+          >ExaArch
+        </a>
+        <nav class="links" id="links" aria-label="التنقل الرئيسي">
+          <a href="#home" class="on">الرئيسية</a>
+          <a href="#features">مميزات التطبيق</a>
+          <a href="#how">كيفية الاستخدام</a>
+          <a href="#contact">تواصل معنا</a>
+        </nav>
+        <div class="tools">
+          <button
+            class="icon-btn"
+            id="theme"
+            type="button"
+            aria-label="تبديل الوضع الليلي"
+          >
+            <i class="fa-solid fa-sun ico sun" aria-hidden="true"></i
+            ><i class="fa-solid fa-moon ico moon" aria-hidden="true"></i>
+          </button>
+          <button
+            class="icon-btn menu-btn"
+            id="menu"
+            type="button"
+            aria-label="القائمة"
+            aria-expanded="false"
+          >
+            <i class="fa-solid fa-bars ico" aria-hidden="true"></i>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero" id="home" style="padding-bottom: 64px">
+        <div class="wrap hero-grid">
+          <div>
+            <h1 class="brand-name">ExaArch</h1>
+            <h2>كل امتحاناتك السابقة في مكان واحد</h2>
+            <p>
+              منصة بسيطة تساعد طلاب كلية القانون بجامعة القضارف في الوصول إلى
+              امتحاناتهم السابقة ومشاركتها بسهولة.
+            </p>
+            <div class="cta-row">
+              <a
+                class="btn btn-main btn-lg"
+                href="https://1drv.ms/u/c/4d4f25647030be45/IQBGNB_1bU_RS5SfnDpbuFaUAcM5FZZBW2JZYe9b2snRi2c?e=Pglagu"
+                ><i class="fa-solid fa-download ico" aria-hidden="true"></i
+                >تحميل التطبيق</a
+              >
+              <a
+                class="btn btn-ghost"
+                href="mailto:shu8_@hotmail.com"
+                target="_blank"
+                rel="noopener"
+                ><i class="fa-solid fa-envelope ico" aria-hidden="true"></i>أرسل
+                امتحاناتك عبر الإيميل</a
+              >
+            </div>
+          </div>
+          <div class="hero-img">
+            <img
+              src="assets/images/hero-phones.png"
+              width="550"
+              height="475"
+              fetchpriority="high"
+              decoding="async"
+              alt="واجهة تطبيق ExaArch في الوضعين الفاتح والداكن"
+            />
+          </div>
+        </div>
+      </section>
+
+      <section id="features">
+        <div class="wrap">
+          <h2 class="title rv">مميزات التطبيق</h2>
+          <div class="features">
+            <article class="card rv">
+              <div class="badge">
+                <i class="fa-solid fa-layer-group ico" aria-hidden="true"></i>
+              </div>
+              <h3>جميع الفصول</h3>
+              <p>امتحانات مرتبة حسب الفصول الدراسية والسمسترات.</p>
+            </article>
+            <article class="card rv">
+              <div class="badge">
+                <span class="fa-stack ico" aria-hidden="true"
+                  ><i class="fa-solid fa-wifi fa-stack-1x"></i
+                  ><i class="fa-solid fa-slash fa-stack-1x"></i
+                ></span>
+              </div>
+              <h3>يعمل بدون إنترنت</h3>
+              <p>
+                استعرض الامتحانات المحفوظة دون الحاجة إلى اتصال دائم بالإنترنت.
+              </p>
+            </article>
+            <article class="card rv">
+              <div class="badge">
+                <i
+                  class="fa-solid fa-magnifying-glass ico"
+                  aria-hidden="true"
+                ></i>
+              </div>
+              <h3>بحث بسهولة</h3>
+              <p>ابحث عن امتحاناتك حسب المادة أو السنة الدراسية.</p>
+            </article>
+            <article class="card rv">
+              <div class="badge">
+                <i class="fa-solid fa-user-plus ico" aria-hidden="true"></i>
+              </div>
+              <h3>ساهم بامتحاناتك</h3>
+              <p>أرسل امتحاناتك عبر واتساب لتكون متاحة لبقية الطلاب.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section style="padding: 0 0 80px" id="shots">
+        <div class="wrap">
+          <div class="shots rv">
+            <h2>داخل التطبيق</h2>
+            <p class="sub">واجهة عصرية وسهلة الاستخدام</p>
+            <button
+              class="s-arrow s-prev"
+              id="sPrev"
+              type="button"
+              aria-label="السابق"
+            >
+              <i class="fa-solid fa-chevron-right"></i>
+            </button>
+            <button
+              class="s-arrow s-next"
+              id="sNext"
+              type="button"
+              aria-label="التالي"
+            >
+              <i class="fa-solid fa-chevron-left"></i>
+            </button>
+            <div class="s-track" id="sTrack">
+              <div class="s-slide">
+                <img
+                  src="assets/images/app-home.png"
+                  width="450"
+                  height="800"
+                  loading="lazy"
+                  decoding="async"
+                  alt="اختيار السمستر في تطبيق ExaArch"
+                />
+              </div>
+              <div class="s-slide">
+                <img
+                  src="assets/images/app-home-dark.png"
+                  width="450"
+                  height="800"
+                  loading="lazy"
+                  decoding="async"
+                  alt="اختيار السمستر (الوضع الداكن) في تطبيق ExaArch"
+                />
+              </div>
+              <div class="s-slide">
+                <img
+                  src="assets/images/app-exams.png"
+                  width="450"
+                  height="800"
+                  loading="lazy"
+                  decoding="async"
+                  alt="قائمة الامتحانات في تطبيق ExaArch"
+                />
+              </div>
+              <div class="s-slide">
+                <img
+                  src="assets/images/app-exams-dark.png"
+                  width="450"
+                  height="800"
+                  loading="lazy"
+                  decoding="async"
+                  alt="قائمة الامتحانات (الوضع الداكن) في تطبيق ExaArch"
+                />
+              </div>
+              <div class="s-slide">
+                <img
+                  src="assets/images/app-search.png"
+                  width="450"
+                  height="800"
+                  loading="lazy"
+                  decoding="async"
+                  alt="البحث عن مادة في تطبيق ExaArch"
+                />
+              </div>
+              <div class="s-slide">
+                <img
+                  src="assets/images/app-search-dark.png"
+                  width="450"
+                  height="800"
+                  loading="lazy"
+                  decoding="async"
+                  alt="البحث (الوضع الداكن) في تطبيق ExaArch"
+                />
+              </div>
+              <div class="s-slide">
+                <img
+                  src="assets/images/app-empty.png"
+                  width="450"
+                  height="800"
+                  loading="lazy"
+                  decoding="async"
+                  alt="فصل دراسي بدون امتحانات في تطبيق ExaArch"
+                />
+              </div>
+              <div class="s-slide">
+                <img
+                  src="assets/images/app-settings.png"
+                  width="450"
+                  height="800"
+                  loading="lazy"
+                  decoding="async"
+                  alt="الإعدادات في تطبيق ExaArch"
+                />
+              </div>
+            </div>
+            <div class="dots" id="sDots"></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="steps-sec" id="how">
+        <div class="wrap">
+          <h2 class="title rv">كيف يعمل التطبيق؟</h2>
+          <div class="steps">
+            <div class="step rv">
+              <div class="num">01</div>
+              <div>
+                <h3>تحميل التطبيق</h3>
+                <p>قم بتحميل التطبيق وتثبيته على هاتفك.</p>
+              </div>
+            </div>
+            <div class="step rv">
+              <div class="num">02</div>
+              <div>
+                <h3>افتح التطبيق</h3>
+                <p>ادخل إلى التطبيق واستعرض المواد المتاحة.</p>
+              </div>
+            </div>
+            <div class="step rv">
+              <div class="num">03</div>
+              <div>
+                <h3>اختر السمستر</h3>
+                <p>اختر الفصل الدراسي المناسب واعثر على امتحاناتك.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section style="padding: 64px 0">
+        <div class="wrap">
+          <div class="counter rv">
+            <i class="fa-solid fa-download ico" aria-hidden="true"></i>
+            <div class="label">عدد التحميلات</div>
+            <!-- Placeholder: update this value from your backend/counter later -->
+            <!-- data-start: الرقم الوهمي الذي يبدأ منه العدّاد، data-target: الرقم الذي يصل إليه -->
+            <div
+              class="num-big"
+              id="dl-count"
+              data-start="100"
+              data-target="230"
+            >
+              +100
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section style="padding-top: 0">
+        <div class="wrap">
+          <div class="final rv">
+            <h2>استعد لامتحاناتك بطريقة أسهل</h2>
+            <p>كل امتحاناتك السابقة أقرب إليك مع ExaArch.</p>
+            <div class="row">
+              <a
+                class="btn btn-main btn-lg"
+                href="https://1drv.ms/u/c/4d4f25647030be45/IQBGNB_1bU_RS5SfnDpbuFaUAcM5FZZBW2JZYe9b2snRi2c?e=Pglagu"
+                ><i class="fa-solid fa-download ico" aria-hidden="true"></i
+                >تحميل التطبيق</a
+              >
+              <a
+                class="btn btn-ghost btn-lg"
+                href="mailto:shu8_@hotmail.com"
+                target="_blank"
+                rel="noopener"
+                ><i class="fa-solid fa-envelope ico" aria-hidden="true"></i>ساهم
+                في إثراء المحتوى</a
+              >
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer id="contact">
+      <div class="wrap">
+        <div class="foot">
+          <div>
+            <div class="brand">
+              <i
+                class="fa-solid fa-graduation-cap ico"
+                style="font-size: 1.7rem"
+                aria-hidden="true"
+              ></i
+              >ExaArch
+            </div>
+            <p>
+              تطبيق امتحانات صُمم خصيصاً لطلاب كلية الشريعة والقانون بجامعة
+              القضارف.
+            </p>
+          </div>
+          <div class="contact">
+            <a href="https://wa.me/249911653362" target="_blank" rel="noopener"
+              ><i class="fa-brands fa-whatsapp ico" aria-hidden="true"></i>تواصل
+              معنا عبر واتساب</a
+            >
+            <a href="mailto:shu8_@hotmail.com"
+              ><i class="fa-solid fa-envelope ico" aria-hidden="true"></i
+              ><span class="em">shu8_@hotmail.com</span></a
+            >
+          </div>
+        </div>
+        <div class="made">
+          <span class="en">© 2026 Ali-SHU8. All rights reserved.</span>
+          <span class="en">Made for Gadarif Law Students</span>
+          <span class="en"
+            >Developed with
+            <span><i class="fa fa-heart" aria-hidden="true"></i> </span>
+            by SHU8</span
+          >
+        </div>
+      </div>
+    </footer>
+
+    <script src="js/main.js" defer></script>
+    <script src="js/slider.js" defer></script>
+  </body>
+</html>
