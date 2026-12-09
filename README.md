@@ -54,7 +54,7 @@ The project is independent and non-commercial, with an educational purpose.
 For suggestions, contributions, or inquiries:
 
 - **Email:** shu8_@hotmail.com
-- **WhatsApp:** +249 911 653 362
+- **WhatsApp:** +249 910141295
 
 ---
 
